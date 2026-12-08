@@ -1,5 +1,5 @@
-﻿# SRTP deck
+# SRTP deck
 
-Medical image analysis system - USTB SRTP research progress defense deck.
+USTB SRTP research progress defense deck for the medical image analysis system.
 
-Press F for fullscreen, arrows to page.
+F = fullscreen, arrow keys = page.
